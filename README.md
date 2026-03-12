@@ -1,16 +1,56 @@
-## Hi SIDDH 👋
+# Hi 👋, I'm Siddh Jain
 
-<!--
-**Siddh-Jain01/Siddh-Jain01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student  
+💻 Interested in Programming, Web Development, and Data Analytics  
+🚀 Passionate about building useful projects and learning new technologies  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌟 About Me
+- 🌱 I’m currently learning **Web Development and Data Analytics**
+- 👨‍💻 I enjoy building projects and improving my coding skills
+- 📚 Currently exploring **C, C++, Java, HTML, CSS, JavaScript**
+- 🎯 Goal: To become a skilled **Software Developer**
+
+---
+
+## 🛠️ Languages and Tools
+- C
+- C++
+- Java
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+
+---
+
+## 🚀 Projects
+### 📚 EduLearn – Educational Website
+A website where learners can access programming courses and study materials.
+
+Courses included:
+- C Programming
+- C++
+- Java
+- JavaScript
+- HTML
+- CSS
+- R Programming
+
+🔗 Project Link: (Add your repository link here)
+
+---
+
+## 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true)
+
+---
+
+## 📫 Connect With Me
+- GitHub: https://github.com/YOURUSERNAME
+- LinkedIn: (Add your LinkedIn if you have one)
+
+---
+
+⭐ *Always learning and building new things!*
