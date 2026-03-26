@@ -1,5 +1,6 @@
-<h1 align="center">Hello, I'm Siddh Jain 👋</h1>
-<h3 align="center">B.Tech Undergraduate | Software Developer | Web Development & Data Analytics</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00C7B7&center=true&vCenter=true&width=600&lines=Hi+👋,+I'm+Siddh+Jain;B.Tech+Undergraduate;Aspiring+Software+Developer" alt="Typing Animation" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddh-jain-4845823a5" target="_blank">
