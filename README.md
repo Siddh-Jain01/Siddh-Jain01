@@ -1,100 +1,65 @@
-<!-- 🌟 Profile README of Siddh Jain -->
-
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00FFB3&center=true&vCenter=true&width=650&lines=Hi+👋,+I'm+Siddh+Jain;B.Tech+Student;Learning+Programming+and+Web+Development;Building+Projects+like+EduLearn" alt="Typing SVG" />
-</h1>
-
----
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Focus-Programming%20%7C%20Projects-00FFB3?style=for-the-badge&logo=github" />
-</div>
-
----
-
-### 🧠 About Me
-- 🎓 **B.Tech Student**
-- 💻 Interested in **Programming, Web Development & Data Analytics**
-- 🚀 Built a project called **EduLearn – Educational Website**
-- 🛠️ Learning **C, C++, Java, HTML, CSS, JavaScript**
-- ⚡ Passionate about building projects and improving coding skills
-- 🎯 Goal: Become a **Software Developer**
-
----
-
-### 🔧 Currently Working On
-- Practicing **C and C++ programming**
-- Learning **Java**
-- Building **websites using HTML & CSS**
-- Working on **coding projects**
-
----
-
-### 🌐 Connect with Me
+<h1 align="center">Hello, I'm Siddh Jain 👋</h1>
+<h3 align="center">B.Tech Undergraduate | Software Developer | Web Development & Data Analytics</h3>
 
 <p align="center">
-  <a href="https://github.com/siddhjain">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github">
+  <a href="https://www.linkedin.com/in/siddh-jain-4845823a5" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:siddhjain430@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
----
-
-### 🧰 Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,js,vscode,github&theme=dark&perline=8" />
-</p>
-
-- **Programming:** C, C++, Java  
-- **Web:** HTML, CSS, JavaScript  
-- **Tools:** VS Code, GitHub  
-
----
-
-### 💼 Featured Projects
-
-| 🚀 Project | 🧩 Description | 📊 Status |
-|-----------|----------------|-----------|
-| 🌐 **EduLearn Website** | Educational website for programming courses | 🟢 Completed |
-| 💻 **Programming Practice** | C / C++ coding practice programs | 🟡 Ongoing |
-| 📊 **Data Analytics Learning** | Notes and analytics basics | 🔵 Learning |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=siddhjain&show_icons=true&theme=tokyonight&hide_border=true">
+  <img src="https://komarev.com/ghpvc/?username=Siddh-Jain01&style=for-the-badge&color=00C7B7" alt="Profile Views" />
 </p>
 
 ---
 
-### 📈 GitHub Activity
+## 🚀 About Me
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhjain&theme=tokyo-night&hide_border=true">
+I am a dedicated **B.Tech undergraduate** and aspiring Software Developer with a strong focus on web technologies and data analytics. I enjoy transforming complex problems into clean, efficient code and am constantly exploring new frameworks and tools to expand my technical skill set.
+
+* 🎓 **Education:** Pursuing a Bachelor of Technology (B.Tech).
+* 💻 **Core Interests:** Software Engineering, Full-Stack Web Development, and Data Analysis.
+* 🛠️ **Recent Work:** Developed **EduLearn**, an interactive and responsive educational platform.
+* 🎯 **Current Focus:** Deepening my expertise in **Java**, Object-Oriented Programming, and advanced Front-End Development.
+
+---
+
+## 💻 Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,css,javascript,git,github,vscode" alt="My Skills" />
 </p>
 
 ---
 
-### 🎯 Short-Term Goals
-- Strengthen **programming fundamentals**
-- Build more **projects**
-- Learn **data analytics tools**
-- Maintain **consistent GitHub commits**
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Siddh-Jain01&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Siddh-Jain01&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siddh-Jain01&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
-### 📊 Visitor Count
+## 🏆 Achievements & Contributions
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=siddhjain&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Siddh-Jain01&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Siddh-Jain01&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFB3&height=90&section=footer"/>
+  ⭐ <b>Thanks for visiting my profile! Feel free to reach out via <a href="mailto:siddhjain430@gmail.com">email</a> or <a href="https://www.linkedin.com/in/siddh-jain-4845823a5">LinkedIn</a>.</b>
 </p>
-
-<p align="center"><b>Siddh Jain</b> — learning the craft, one commit at a time 🚀</p>
